@@ -1,0 +1,3 @@
+fastapi
+google-genai
+protobuf<5,>=3.20
